@@ -1,5 +1,9 @@
 {% extends 'base.html' %}
 
+{% block header_references %}
+    <link rel="stylesheet" href="blog/index.css">
+{% endblock %}
+
 {% block title %}
     My Blog
 {% endblock %}
@@ -14,7 +18,7 @@
 
     <section id="welcome">
         <header>
-            <img src="" alt="Nazanin - Author Of This blog">
+            <img src="{% static 'blog/images/master.jpg' %}" alt="Nazanin - Author Of This blog">
             <h2>Nazanin blog project</h2>
         </header>
         <p>Hi, My name is Nazanin, Im a Software Developer
