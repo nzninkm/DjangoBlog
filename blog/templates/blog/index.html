@@ -10,12 +10,7 @@
 {% endblock %}
 
 {% block content %}
-    <header id="main-navigation">
-        <a href="">Nazanin Blog</a>
-    <nav>
-        <a href="">All Posts</a>
-    </nav>
-    </header>
+
 
     <section id="welcome">
         <header>
@@ -31,58 +26,10 @@
     <section id="latest-posts">
     <h2>Latest Posts</h2>
     <ul>
-        <li>
-            <article class="post">
-                <a href="">
-                    <img src="{% static 'blog/images/django-logo.jpg' %}" alt="">
-                    <div class="post__content">
-                        <h3>Learning Django</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium architecto debitis fuga fugiat incidunt libero nam nobis numquam quia repellat.
-                        </p>
-                    </div>
-                </a>
-            </article>
-        </li>
-        <li>
-            <article class="post">
-                <a href="">
-                    <img src="{% static 'blog/images/django-logo.jpg' %}" alt="">
-                    <div class="post__content">
-                        <h3>Learning Django</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium architecto debitis fuga fugiat incidunt libero nam nobis numquam quia repellat.
-                        </p>
-                    </div>
-                </a>
-            </article>
-        </li>
-        <li>
-            <article class="post">
-                <a href="">
-                    <img src="{% static 'blog/images/django-logo.jpg' %}" alt="">
-                    <div class="post__content">
-                        <h3>Learning Django</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium architecto debitis fuga fugiat incidunt libero nam nobis numquam quia repellat.
-                        </p>
-                    </div>
-                </a>
-            </article>
-        </li>
-        <li>
-            <article class="post">
-                <a href="">
-                    <img src="{% static 'blog/images/django-logo.jpg' %}" alt="">
-                    <div class="post__content">
-                        <h3>Learning Django</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium architecto debitis fuga fugiat incidunt libero nam nobis numquam quia repellat.
-                        </p>
-                    </div>
-                </a>
-            </article>
-        </li>
+        {% include 'blog/includes/post.html' %}
+        {% include 'blog/includes/post.html' %}
+        {% include 'blog/includes/post.html' %}
+        {% include 'blog/includes/post.html' %}
     </ul>
     </section>
 
