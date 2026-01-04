@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    My Blog
+{% endblock %}
+
+{% block content %}
+    <header id="main-navigation">
+        <a href="">Toplearn Blog</a>
+    <nav>
+        <a href="">All Posts</a>
+    </nav>
+    </header>
+
+    <section id="welcome">
+        <header>
+            <img src="" alt="Nazanin - Author Of This blog">
+            <h2>Nazanin blog project</h2>
+        </header>
+        <p>Hi, My name is Nazanin, Im a Software Developer
+            <br>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aut debitis dicta dolorum eos ex fugit in ipsam iusto labore laboriosam laborum minus nemo, nihil nobis numquam quasi quia quo, ratione repudiandae sit tempore unde veniam vitae voluptatem? Accusantium, officiis!
+        </p>
+    </section>
+    
+    <section id="latest-posts">
+    <h2>Latest Posts</h2>
+    <ul>
+        <li>
+            <article class="post">
+                <a href="">
+                    <img src="learning django" alt="">
+                    <div class="post__content">
+                        <h3>Learning Django</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium architecto debitis fuga fugiat incidunt libero nam nobis numquam quia repellat.
+                        </p>
+                    </div>
+                </a>
+            </article>
+        </li>
+    </ul>
+    </section>
+
+    <section class="about">
+    <h2>What I Do</h2>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur autem beatae consequuntur deleniti dolor dolorem dolores eius esse exercitationem fuga illum maiores minus placeat quaerat quia quibusdam quidem quos reiciendis rem repellat, repudiandae rerum suscipit veritatis. Blanditiis dolore dolores est et excepturi in iure laborum, neque quo. Alias dignissimos, eius excepturi itaque nam neque quo tempore. Asperiores deserunt incidunt minima?
+    </p>
+    </section>
+
+{% endblock %}
